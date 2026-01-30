@@ -4,8 +4,6 @@ A PyTorch implementation of the **Data-Efficient Image Transformer (DeiT)** trai
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-red.svg)
-![License](https://img.shields.io/badge/License-MIT-green.svg)
-
 ## Overview
 
 This project implements a Vision Transformer (ViT) variant that uses **knowledge distillation** to achieve high accuracy with less training data. The key innovation is the addition of a **distillation token** that learns to mimic a teacher network's predictions.
@@ -151,12 +149,3 @@ If you use this code in your research, please cite:
 }
 ```
 
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Acknowledgments
-
-- [Hugging Face](https://huggingface.co/) for transformer implementations
-- [PyTorch](https://pytorch.org/) team for the amazing framework
-- [Google Colab](https://colab.research.google.com/) for free GPU access
